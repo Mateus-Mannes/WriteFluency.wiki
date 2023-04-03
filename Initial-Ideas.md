@@ -36,7 +36,7 @@
 
 ## Frontend (Angular):
 
-* Develop a single-page app using Angular that includes a user interface for selecting a subject and complexity level.
+Develop a single-page app using Angular that includes a user interface for selecting a subject and complexity level.
 
 ## Backend (.NET):
 
